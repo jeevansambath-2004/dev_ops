@@ -1,0 +1,103 @@
+.images-div{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 70px;
+}
+
+.images-list-items{
+    height: 60px;
+}
+
+.updates-nav ul{
+    display: flex;
+    list-style-type: none;
+}
+
+.updates-nav ul li{
+    padding: 12px 50px;
+    font-size: 2.2rem;
+    cursor: pointer;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    position: relative;
+    color: #667eea;
+}
+
+.updates-nav ul li::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 3px;
+    background: #764ba2;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.updates-nav ul li:hover{
+    color: #764ba2;
+    transform: scale(1.05);
+}
+
+.updates-nav ul li:hover::after {
+    width: 80%;
+}
+
+.updates{
+    width: 500px;
+}
+
+.images-div img{
+    height: 100px;
+    transition: all 0.3s ease;
+    filter: drop-shadow(0 4px 12px rgba(102, 126, 234, 0.15));
+}
+
+.images-div img:hover {
+    transform: scale(1.08);
+    filter: drop-shadow(0 8px 20px rgba(102, 126, 234, 0.25));
+}
+
+.updates-main{
+    display: flex;
+    justify-content: center;
+    padding-left: 60px;
+    overflow-y: scroll;
+    height: 350px;
+    overflow: scroll;
+    border-radius: 12px;
+}
+
+.updates-main ul{
+    list-style: inside;
+    list-style-type: disc;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 1.6rem;
+    color: #555;
+    padding: 20px;
+    line-height: 1.8;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(102, 126, 234, 0.1);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(135deg, #555bc2, #667eea);
+}
+
+

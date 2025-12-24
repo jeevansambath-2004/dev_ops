@@ -1,0 +1,365 @@
+.learning-wrapper {
+  min-height: 100vh;
+  background-color: #f5f7fa;
+}
+
+.learning-container {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 20px;
+  padding: 100px 20px 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Sidebar */
+.learning-sidebar {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  height: fit-content;
+  position: sticky;
+  top: 100px;
+}
+
+.course-progress {
+  margin-bottom: 30px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #667eea;
+}
+
+.course-progress h3 {
+  color: #2c3e50;
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+}
+
+.progress-bar {
+  height: 8px;
+  background: #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  transition: width 0.3s ease;
+}
+
+.progress-text {
+  color: #667eea;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.chapters-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.chapter-item {
+  border-radius: 8px;
+  overflow: hidden;
+  background: #f9f9f9;
+}
+
+.chapter-btn {
+  width: 100%;
+  padding: 12px;
+  background: transparent;
+  border: none;
+  text-align: left;
+  font-weight: 600;
+  color: #555;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-left: 4px solid transparent;
+}
+
+.chapter-btn:hover {
+  background: #f0f0f0;
+  border-left-color: #667eea;
+}
+
+.chapter-btn.active {
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(62, 221, 132, 0.1));
+  color: #667eea;
+  border-left-color: #667eea;
+}
+
+.lessons-list {
+  display: none;
+  background: white;
+  padding: 10px;
+  gap: 5px;
+  flex-direction: column;
+}
+
+.chapter-btn.active ~ .lessons-list {
+  display: flex;
+}
+
+.lesson-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 4px;
+  color: #666;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.lesson-item:hover {
+  background: #f5f5f5;
+}
+
+.lesson-item.completed {
+  color: #3EDD84;
+  font-weight: 600;
+}
+
+.lesson-check {
+  font-weight: 700;
+  min-width: 20px;
+}
+
+/* Main Content */
+.learning-content {
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.chapter-header {
+  margin-bottom: 40px;
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 20px;
+}
+
+.chapter-header h2 {
+  color: #2c3e50;
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.chapter-description {
+  color: #666;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.lessons-container {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.lesson-card {
+  padding: 25px;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.lesson-card:hover {
+  border-color: #667eea;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.2);
+}
+
+.lesson-card.completed {
+  background: linear-gradient(135deg, rgba(62, 221, 132, 0.1) 0%, rgba(102, 126, 234, 0.05) 100%);
+  border-color: #3EDD84;
+}
+
+.lesson-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.lesson-header h3 {
+  color: #2c3e50;
+  font-size: 1.3rem;
+  margin: 0;
+}
+
+.duration {
+  background: #667eea;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.lesson-content {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  min-height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lesson-content p {
+  color: #999;
+  margin: 0;
+}
+
+.complete-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.complete-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.3);
+}
+
+.complete-btn.completed {
+  background: #3EDD84;
+  cursor: default;
+}
+
+.complete-btn:disabled {
+  opacity: 0.7;
+  cursor: default;
+}
+
+/* Completion Container */
+.completion-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 100px);
+  padding: 40px 20px;
+}
+
+.completion-card {
+  background: white;
+  border-radius: 15px;
+  padding: 60px 40px;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+  max-width: 600px;
+}
+
+.celebration {
+  font-size: 5rem;
+  margin-bottom: 20px;
+  animation: bounce 1s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+.completion-card h1 {
+  font-size: 2.5rem;
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+.completion-card p {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.cert-btn {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 14px 40px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-right: 15px;
+  transition: all 0.3s ease;
+}
+
+.cert-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+}
+
+.back-btn {
+  background: white;
+  color: #667eea;
+  border: 2px solid #667eea;
+  padding: 12px 30px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  background: #667eea;
+  color: white;
+}
+
+@media (max-width: 1024px) {
+  .learning-container {
+    grid-template-columns: 250px 1fr;
+  }
+
+  .learning-sidebar {
+    top: 80px;
+  }
+}
+
+@media (max-width: 768px) {
+  .learning-container {
+    grid-template-columns: 1fr;
+  }
+
+  .learning-sidebar {
+    position: static;
+  }
+
+  .learning-content {
+    padding: 20px;
+  }
+
+  .chapter-header h2 {
+    font-size: 1.5rem;
+  }
+
+  .lesson-card {
+    padding: 15px;
+  }
+
+  .completion-card {
+    padding: 40px 20px;
+  }
+
+  .cert-btn,
+  .back-btn {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}

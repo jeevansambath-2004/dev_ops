@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css?family=Merriweather|Open+Sans');
+
+.card-container{
+  display: flex;
+  justify-content: center;
+}
+
+.square:hover {
+    -webkit-transform: translateY(-8px);
+    -ms-transform: translateY(-8px);
+    transform: translateY(-8px);
+    -webkit-box-shadow: 0 15px 45px rgba(0, 0, 0, 0.15);
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.15);
+}
+
+.square{
+  width: 360px;
+  min-height: 480px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0px 10px 35px rgba(0, 0, 0, 0.1);
+  -webkit-transition: all 0.3s ease;
+  -o-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.mask{
+  width: 100%;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  border-bottom: 2px solid #e0e0e0;
+  position: relative;
+}
+
+.mask a {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.square img{
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 15px;
+  max-height: 180px;
+}
+
+.h1{
+  margin: 0;
+  text-align: left;
+  padding: 20px 20px 10px 20px;
+  font-family: 'Merriweather', serif;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.4;
+  min-height: 50px;
+}
+
+.courseCard-desc{
+ text-align: left;
+ padding: 0px 20px;
+ font-family: 'Open Sans', sans-serif;
+ font-size: 13px;
+ color: #555;
+ line-height: 1.6;
+ flex-grow: 1;
+ display: -webkit-box;
+ -webkit-line-clamp: 3;
+ -webkit-box-orient: vertical;
+ overflow: hidden;
+}
+
+.button {
+    background-color: #3EDD84;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 5px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: 'Open Sans', sans-serif;
+    border: none;
+    transition: all 0.3s ease;
+    flex: 1;
+}
+
+.button:hover {
+    background-color: #2dc96f;
+    transform: scale(1.05);
+}
+
+.button-group {
+    display: flex;
+    gap: 10px;
+    margin: 15px 20px 20px 20px;
+}
+
+.button-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.button-primary:hover {
+    background: linear-gradient(135deg, #5568d3 0%, #6a3f96 100%);
+}
+
+.button-secondary {
+    background-color: white;
+    color: #667eea;
+    border: 2px solid #667eea;
+}
+
+.button-secondary:hover {
+    background-color: #667eea;
+    color: white;
+}
+
+.link-title{
+  color: #FF0063;
+  text-decoration: none;
+}
+
+.link-title:hover{
+  color: #c70049;
+  text-decoration: underline;
+}
+
+@media screen and (max-width:1308px) {
+  .square{
+    width: 320px;
+    min-height: 460px;
+  }
+}
+
+@media screen and (max-width:1122px) {
+  .square{
+    width: 300px;
+    min-height: 440px;
+  }
+}
+
+@media screen and (max-width:850px) {
+  .square{
+    width: 280px;
+    min-height: 420px;
+  }
+}
+
+@media screen and (max-width:729px) {
+  .square{
+    width: 320px;
+    min-height: 450px;
+  }
+}
+
+@media screen and (max-width:460px) {
+  .square{
+    width: 100%;
+    max-width: 360px;
+    min-height: 440px;
+    margin: 0 auto;
+  }
+}

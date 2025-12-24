@@ -1,0 +1,133 @@
+.course_container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+    gap: 30px;
+    justify-content: center;
+    margin: 50px auto;
+    max-width: 1400px;
+    padding: 0 20px;
+}
+
+.explore-wrapper{
+    margin-bottom: 100px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+    padding-top: 70px;
+    display: flex;
+    flex-direction: column;
+}
+
+.explore-content {
+    flex: 1;
+}
+
+.explore-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin: 40px 0 30px 0;
+    font-weight: 700;
+}
+
+.course-card-wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.pagination-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 40px 20px;
+    background: white;
+    border-top: 2px solid #e0e0e0;
+    margin-bottom: 80px;
+}
+
+.pagination-btn {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+}
+
+.pagination-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 35px rgba(102, 126, 234, 0.4);
+}
+
+.pagination-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.page-number {
+    font-weight: 600;
+    color: #2c3e50;
+    font-size: 16px;
+    min-width: 100px;
+    text-align: center;
+}
+
+@media screen and (max-width: 1122px) {
+    .course_container{
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 25px;
+    }
+}
+
+@media screen and (max-width: 729px) {
+    .course_container{
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .explore-title {
+        font-size: 2rem;
+    }
+
+    .pagination-container {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .pagination-btn {
+        padding: 10px 20px;
+        font-size: 13px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .course_container {
+        grid-template-columns: 1fr;
+        padding: 0 10px;
+    }
+
+    .explore-title {
+        font-size: 1.5rem;
+        margin: 20px 0;
+    }
+
+    .pagination-container {
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+    }
+
+    .pagination-btn {
+        width: 100%;
+        padding: 12px 15px;
+    }
+
+    .page-number {
+        width: 100%;
+    }
+}

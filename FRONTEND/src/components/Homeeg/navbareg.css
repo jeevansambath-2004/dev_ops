@@ -1,0 +1,372 @@
+.eg-navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 40px;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    box-sizing: border-box;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #555bc2 100%);
+    height: 75px;
+    box-shadow: 0 8px 30px rgba(102, 126, 234, 0.35);
+    gap: 20px;
+    backdrop-filter: blur(10px);
+}
+
+.eg-logo {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.eg-logo a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 65px;
+    width: 65px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.25);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.eg-logo a:hover {
+    background: rgba(255, 255, 255, 0.35);
+    transform: scale(1.08) rotate(5deg);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.eg-logo img{
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    mix-blend-mode: normal;
+    transition: all 0.3s ease;
+}
+
+.eg-logo img:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
+
+.eg-nav-items{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex: 1;
+}
+
+.eg-nav-btn{
+    background-color: transparent;
+    border: none;
+    outline: none;
+    font-size: 1.4rem;
+    color: white;
+    font-weight: 700;
+    padding: 12px 22px;
+    border-radius: 8px;
+    transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    cursor: pointer;
+    position: relative;
+}
+
+.eg-nav-btn::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 0;
+    height: 3px;
+    background: #3EDD84;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.eg-nav-btn:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    transform: translateY(-3px);
+}
+
+.eg-nav-btn:hover::after {
+    width: 80%;
+}
+
+.eg-nav-btn a{
+    text-decoration: none;
+    color: white;700;
+    font-size: 1.1rem;
+    padding: 10px 18px;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.15);
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.25)gba(255, 255, 255, 0.15);
+    transform: translateY(-2px);
+}
+
+.eg-nav-items-link:hover{
+    color: #3EDD84;
+}
+
+.eg-nav-buttons {
+    display: flex;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.eg-nav-user-name {
+    color: white;
+    font-weight: 600;
+    font-size: 1.05rem;
+    padding: 8px 16px;
+    border-radius: 6px;
+    background-color: rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.eg-nav-logout {
+    background-color: #3EDD84;
+    color: #667eea;
+    border: 2px solid #3EDD84;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.eg-nav-logout:hover {
+    background-color: white;
+    color: #667eea;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(62, 221, 132, 0.3);
+}
+
+.eg-nav-login,
+.eg-nav-signup,
+.eg-nav-cart {
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-block;
+    cursor: pointer;
+    border: none;
+}
+
+.eg-nav-login {
+    color: white;
+    background-color: transparent;
+    border: 2px solid white;
+}
+
+.eg-nav-login:hover {
+    background-color: white;
+    color: #667eea;
+    transform: translateY(-2px);
+}
+
+.eg-nav-cart {
+    color: white;
+    background-color: rgba(255, 255, 255, 0.15);
+    border: 2px solid white;
+}
+
+.eg-nav-cart:hover {
+    background-color: #3EDD84;
+    color: #667eea;
+    border-color: #3EDD84;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(62, 221, 132, 0.3);
+}
+
+.eg-nav-signup {
+    color: #667eea;
+    background-color: white;
+    border: 2px solid white;
+}
+
+.eg-nav-signup:hover {
+    background-color: #3EDD84;
+    color: white;
+    border-color: #3EDD84;
+    transform: translateY(-2px);
+}
+
+.get-started-btn {
+    flex-shrink: 0;
+}
+
+.button-28 {
+    appearance: none;
+    background-color: transparent;
+    border: 2px solid white;
+    border-radius: 8px;
+    box-sizing: border-box;
+    color: white;
+    cursor: pointer;
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: normal;
+    margin: 0;
+    min-height: 40px;
+    outline: none;
+    padding: 10px 16px;
+    text-align: center;
+    text-decoration: none;
+    transition: all 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+    will-change: transform;
+}
+
+.button-28:hover {
+    color: #667eea;
+    background-color: white;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+}
+
+.button-28:active {
+    box-shadow: none;
+    transform: translateY(0);
+}
+
+@media screen and (max-width: 1024px) {
+    .eg-navbar {
+        padding: 12px 30px;
+        gap: 15px;
+    }
+
+    .eg-nav-items {
+        gap: 12px;
+    }
+
+    .eg-nav-btn {
+        font-size: 1rem;
+        padding: 8px 12px;
+    }
+
+    .eg-nav-login,
+    .eg-nav-signup {
+        padding: 8px 14px;
+        font-size: 1rem;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .eg-navbar {
+        padding: 10px 20px;
+        height: 65px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .eg-logo img{
+        width: 45px;
+        height: 45px;
+    }
+
+    .eg-nav-items {
+        order: 2;
+        width: 100%;
+        gap: 8px;
+        margin-top: 8px;
+    }
+
+    .eg-nav-btn {
+        font-size: 0.95rem;
+        padding: 6px 10px;
+    }
+
+    .eg-nav-buttons {
+        order: 3;
+        width: 100%;
+        gap: 8px;
+        margin-top: 8px;
+    }
+
+    .eg-nav-login,
+    .eg-nav-signup {
+        flex: 1;
+        padding: 8px 12px;
+        font-size: 0.9rem;
+        text-align: center;
+    }
+
+    .get-started-btn {
+        order: 1;
+    }
+}
+
+@media screen and (max-width:560px) {
+    .eg-nav-btn {
+        font-size: 0.85rem;
+        padding: 5px 8px;
+    }
+
+    .eg-logo img{
+        width: 40px;
+        height: 40px;
+    }
+
+    .eg-nav-items {
+        display: flex;
+        justify-content: space-evenly;
+        gap: 5px;
+    }
+
+    .eg-nav-buttons {
+        gap: 6px;
+    }
+
+    .eg-nav-login,
+    .eg-nav-signup {
+        padding: 6px 10px;
+        font-size: 0.8rem;
+    }
+
+    .button-28 {
+        padding: 8px 12px;
+        font-size: 0.9rem;
+    }
+}
+
+@media screen and (max-width:380px){
+    .eg-logo img{
+        width: 35px;
+        height: 35px;
+    }
+
+    .eg-nav-btn{
+        font-size: 0.75rem;
+        padding: 4px 6px;
+    }
+
+    .eg-nav-login,
+    .eg-nav-signup {
+        padding: 5px 8px;
+        font-size: 0.7rem;
+    }
+}
+
+
+
+  
