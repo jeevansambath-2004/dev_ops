@@ -1,37 +1,77 @@
-# CourseConnect - A Course Recommendation System
+﻿ CourseConnect – Course Recommendation System
 
-Welcome to CourseConnect - where technology meets education to revolutionize your learning journey! 🚀📚
+CourseConnect is a MERN-stack based course recommendation platform integrated with Machine Learning and Deep Learning models via FastAPI.
+It helps users explore, compare, and discover courses across multiple platforms based on their interests and search queries.
 
-CourseConnect is a powerful course recommendation system built using the MERN (MongoDB, Express.js, React.js, Node.js) stack, along with machine learning and deep learning models powered by FastAPI. This project aims to provide users with personalized course recommendations based on their skills, preferences, and learning patterns. Whether you're a student looking for the perfect course or an enthusiast eager to expand your knowledge, CourseConnect is your gateway to an enriched learning experience.
+##  Project Folder Structure (Frontend)
+```
+COURSECONNECT-MAIN
 
-## Key Features
-- **MERN Stack:** Leveraging the full potential of the MERN stack for a seamless and responsive web application.
-- **Machine Learning & Deep Learning:** Employing state-of-the-art ML and DL models to analyze user behavior and preferences for accurate course recommendations.
-- **FastAPI Integration:** Utilizing FastAPI to enhance the efficiency and speed of handling backend processes.
-- **User Profiles:** Creating personalized user profiles to fine-tune recommendations based on individual learning goals.
+ CourseConnect-main
+     FRONTEND
+         src
+            components
+               Courses
+                  Explore
+               CourseDetailPage.css
+               CourseDetailPage.jsx
+               CourseDetailsModal.css
+               CourseDetailsModal.jsx
+               Homeeg
+               Homepage
+               Learning
+               Navbar
+           
+            Animation1.json
+            Animation2.json
+            Animation3.json
+            Animation4.json
+            App.jsx
+            main.jsx
+        
+         .eslintrc.cjs
+         index.html
+         package.json
+         package-lock.json
+         vite.config.js
+         README.md
+```
 
-- ![Website Images](https://github.com/rishikeshbiradar/CourseConnect/blob/main/WEBSITE%20IMAGES/Landing%20and%20Introduction%20Page.png)
-- ![Website Images](https://github.com/rishikeshbiradar/CourseConnect/blob/main/WEBSITE%20IMAGES/Platform%20Overview%20Page.png)
-- ![Website Images](https://github.com/rishikeshbiradar/CourseConnect/blob/main/WEBSITE%20IMAGES/Recommended%20Courses%20based%20search%20query..png)
-- ![Website Images](https://github.com/rishikeshbiradar/CourseConnect/blob/main/WEBSITE%20IMAGES/Course%20Details%20and%20Discription.png)
-- ![Website Images](https://github.com/rishikeshbiradar/CourseConnect/blob/main/WEBSITE%20IMAGES/Categorical%20search%20(Quick%20Search).png)
-- ![Website Images](https://github.com/rishikeshbiradar/CourseConnect/blob/main/WEBSITE%20IMAGES/Course%20Comparison%20based%20on%20different%20parameters.png)
+##  Application UI Screenshots
+-  Landing & Introduction Page
+-  Platform Overview Page
+-  Recommended Courses (Search Query Based)
+-  Course Details & Description
+-  Categorical / Quick Search
+-  Course Comparison
 
+##  Technologies Used
+- **React.js** – Frontend UI
+- **Vite** – Fast development build tool
+- **Node.js & Express.js** – Backend services
+- **MongoDB** – Database
+- **FastAPI (Python)** – ML/DL recommendation engine
 
+##  How to Run Frontend
+```bash
+cd FRONTEND
+npm install
+npm run dev
+```
 
+**App runs at:** http://localhost:5173
 
+##  Contribution
 
+Feel free to fork this repository and submit pull requests for:
+- UI improvements
+- Recommendation logic enhancement
+- Performance optimization
+- Feature additions
 
-
-
-
-
-## Technologies Used
-- **MongoDB:** Database for storing user profiles, course data, and learning patterns.
-- **Express.js:** Backend framework for handling server-side operations.
-- **React.js:** Frontend library for building a dynamic and interactive user interface.
-- **Node.js:** Server-side JavaScript runtime for building scalable and high-performance applications.
-- **FastAPI:** Fast and modern web framework for building APIs with Python 3.7+.
-
-## Contribution
-Contributions are welcome! If you'd like to enhance CourseConnect, add new features, or suggest improvements, feel free to open a pull request or submit an issue.
+### Coming Next:
+-  Backend README
+-  Final-year project abstract
+-  Architecture diagram
+-  PPT content
+-  Deployment steps
